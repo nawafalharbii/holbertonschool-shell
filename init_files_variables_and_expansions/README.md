@@ -7,3 +7,4 @@
 - `5-local_variables`: displays local variables, environment variables, and functions.
 - `5-local_variables`: displays local variables, environment variables, and functions.
 - `5-local_variables`: displays local variables, environment variables, and functions.
+- `6-create_local_variable`: creates a local variable named BEST with the value School.
