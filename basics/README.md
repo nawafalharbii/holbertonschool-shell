@@ -19,3 +19,4 @@ This directory contains basic shell scripts.
 - **11-lists**: lists all files, including hidden ones, in the current directory, its parent and /boot, in long format.
 - **12-file_type**: prints the type of the file named iamafile located in /tmp.
 - **13-symbolic_link**: creates a symbolic link named __ls__ to /bin/ls in the current working directory.
+- **14-copy_html**: copies all .html files from the current directory to its parent, only if they are new or newer.
