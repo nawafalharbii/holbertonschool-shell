@@ -26,3 +26,4 @@ Scripts about I/O redirections and filters.
 - `19-AZ`: replaces all A characters with Z and c characters with e.
 - `20-hiago`: removes all c and C characters from input.
 - `21-reverse`: reverses the input using rev.
+- `22-users_and_homes`: displays users and their home directories sorted alphabetically by username.
