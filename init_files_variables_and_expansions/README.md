@@ -11,3 +11,4 @@
 - `7-create_global_variable`: creates a global environment variable named BEST with the value School.
 - `8-true_knowledge`: adds 128 to the value of TRUEKNOWLEDGE and prints the result.
 - `8-true_knowledge`: adds 128 to the value of TRUEKNOWLEDGE and prints the result.
+- `9-divide_and_rule`: divides POWER by DIVIDE and prints the result.
