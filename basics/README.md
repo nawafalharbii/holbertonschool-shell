@@ -10,3 +10,4 @@ This directory contains basic shell scripts.
 - **3-listfiles**: displays the contents of the current directory in long format.
 - **4-listmorefiles**: displays the contents of the current directory in long format, including hidden files.
 - **5-listfilesdigitonly**: displays the contents of the current directory in long format, with user and group IDs shown numerically, including hidden files.
+- **6-firstdirectory**: creates a directory named my_first_directory in /tmp.
