@@ -12,3 +12,4 @@ Scripts about file permissions, users and groups.
 - **4-empty**: creates an empty file called hello.
 - **4-empty**: creates an empty file called hello.
 - **5-execute**: adds execute permission to the owner of the file hello.
+- **6-multiple_permissions**: adds execute permission to the owner and the group, and read permission to others, on the file hello.
