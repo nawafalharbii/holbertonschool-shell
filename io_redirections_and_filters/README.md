@@ -19,3 +19,4 @@ Scripts about I/O redirections and filters.
 - `11-directories`: counts the directories and subdirectories in the current directory, including hidden ones
 - `12-newest_files`: displays the 10 newest files in the current directory, newest first
 - `13-unique`: reads a list of words and prints, sorted, only those that appear exactly once
+- `14-findthatword`: displays the lines containing "root" from `/etc/passwd`
