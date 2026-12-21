@@ -14,3 +14,4 @@ Scripts about file permissions, users and groups.
 - **5-execute**: adds execute permission to the owner of the file hello.
 - **6-multiple_permissions**: adds execute permission to the owner and the group, and read permission to others, on the file hello.
 - **7-everybody**: adds execution permission to the owner, the group and other users on the file hello.
+- **8-James_Bond**: sets the permissions of the file hello: no permission for owner and group, all permissions for other users.
