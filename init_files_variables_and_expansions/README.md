@@ -6,3 +6,4 @@
 - `5-local_variables`: displays local variables, environment variables, and functions.
 - `5-local_variables`: displays local variables, environment variables, and functions.
 - `5-local_variables`: displays local variables, environment variables, and functions.
+- `5-local_variables`: displays local variables, environment variables, and functions.
