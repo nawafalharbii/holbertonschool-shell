@@ -1,0 +1,14 @@
+total 48
+drwxr-xr-x. 2 root root 4096 Dec 21 18:13 .
+drwxr-xr-x. 6 root root 4096 Dec 21 18:13 ..
+-rwxr-xr-x. 1 root root   32 Dec 21 18:13 0-hello_world
+-rwxr-xr-x. 1 root root   28 Dec 21 18:13 1-confused_smiley
+-rwxr-xr-x. 1 root root   28 Dec 21 18:13 2-hellofile
+-rwxr-xr-x. 1 root root   39 Dec 21 18:13 3-twofiles
+-rwxr-xr-x. 1 root root   29 Dec 21 18:13 4-lastlines
+-rwxr-xr-x. 1 root root   29 Dec 21 18:13 5-firstlines
+-rwxr-xr-x. 1 root root   40 Dec 21 18:13 6-third_line
+-rwxr-xr-x. 1 root root   99 Dec 21 18:13 7-file
+-rwxr--r--. 1 root root   36 Dec 21 18:13 8-cwd_state
+-rw-r--r--. 1 root root  699 Dec 21 18:13 README.md
+-rw-r--r--. 1 root root    0 Dec 21 18:17 ls_cwd_content
