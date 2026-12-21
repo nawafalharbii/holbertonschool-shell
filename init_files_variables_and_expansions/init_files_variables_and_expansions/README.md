@@ -1,1 +1,2 @@
 - `0-alias`: creates an alias named ls that runs rm -f *.
+- `0-alias`: creates an alias named ls that runs rm -f *.
