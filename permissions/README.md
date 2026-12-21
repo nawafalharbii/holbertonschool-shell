@@ -18,3 +18,4 @@ Scripts about file permissions, users and groups.
 - **9-John_Doe**: sets the mode of the file hello to -rwxr-x-wx.
 - **10-mirror_permissions**: sets the mode of the file hello to the same as olleh's mode.
 - **11-directories_permissions**: adds execute permission to all subdirectories of the current directory for the owner, the group and other users.
+- **12-directory_permissions**: creates a directory called my_dir with permissions 751 in the working directory.
