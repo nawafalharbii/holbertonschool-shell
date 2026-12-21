@@ -27,3 +27,4 @@ Scripts about I/O redirections and filters.
 - `20-hiago`: removes all c and C characters from input.
 - `21-reverse`: reverses the input using rev.
 - `22-users_and_homes`: displays users and their home directories sorted alphabetically by username.
+- `example`: prints Hello.
