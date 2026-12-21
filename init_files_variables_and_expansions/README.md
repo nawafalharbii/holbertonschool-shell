@@ -3,3 +3,4 @@
 - `2-path`: adds /action to the end of PATH.
 - `3-paths`: counts the directories in PATH.
 - `4-global_variables`: displays all environment variables.
+- `5-local_variables`: displays local variables, environment variables, and functions.
