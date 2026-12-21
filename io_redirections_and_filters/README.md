@@ -24,3 +24,4 @@ Scripts about I/O redirections and filters.
 - `16-whatsnext`: displays lines containing "root" in `/etc/passwd` and the 3 lines after each
 - `17-hidethisword`: displays the lines in `/etc/passwd` that do not contain "bin"
 - `19-AZ`: replaces all A characters with Z and c characters with e.
+- `20-hiago`: removes all c and C characters from input.
