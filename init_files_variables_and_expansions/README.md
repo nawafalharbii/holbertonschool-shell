@@ -14,3 +14,4 @@
 - `9-divide_and_rule`: divides POWER by DIVIDE and prints the result.
 - `9-divide_and_rule`: divides POWER by DIVIDE and prints the result.
 - `10-love_exponent_breath`: displays BREATH raised to the power LOVE.
+- `11-binary_to_decimal`: converts BINARY from base 2 to base 10.
