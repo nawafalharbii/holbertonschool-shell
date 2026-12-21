@@ -10,3 +10,4 @@
 - `6-create_local_variable`: creates a local variable named BEST with the value School.
 - `7-create_global_variable`: creates a global environment variable named BEST with the value School.
 - `8-true_knowledge`: adds 128 to the value of TRUEKNOWLEDGE and prints the result.
+- `8-true_knowledge`: adds 128 to the value of TRUEKNOWLEDGE and prints the result.
