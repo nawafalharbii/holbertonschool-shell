@@ -13,3 +13,4 @@
 - `8-true_knowledge`: adds 128 to the value of TRUEKNOWLEDGE and prints the result.
 - `9-divide_and_rule`: divides POWER by DIVIDE and prints the result.
 - `9-divide_and_rule`: divides POWER by DIVIDE and prints the result.
+- `10-love_exponent_breath`: displays BREATH raised to the power LOVE.
