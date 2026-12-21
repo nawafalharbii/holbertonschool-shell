@@ -16,3 +16,4 @@ Scripts about I/O redirections and filters.
 - `9-duplicate_last_line`: duplicates the last line of the file `iacta`
 - `9-duplicate_last_line`: duplicates the last line of the file `iacta`
 - `10-no_more_js`: deletes all regular `.js` files in the current directory and subfolders
+- `11-directories`: counts the directories and subdirectories in the current directory, including hidden ones
