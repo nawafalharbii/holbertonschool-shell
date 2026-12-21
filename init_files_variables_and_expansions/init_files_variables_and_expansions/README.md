@@ -1,3 +1,4 @@
 - `0-alias`: creates an alias named ls that runs rm -f *.
 - `0-alias`: creates an alias named ls that runs rm -f *.
 - `1-hello_you`: prints hello followed by the current Linux user.
+- `1-hello_you`: prints hello followed by the current Linux user.
